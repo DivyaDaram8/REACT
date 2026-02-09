@@ -1,0 +1,1 @@
+In react you all need to learn is component, prop, states, events etc

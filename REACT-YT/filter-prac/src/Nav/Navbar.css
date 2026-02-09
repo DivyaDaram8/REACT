@@ -1,0 +1,11 @@
+.navbar{
+    margin: 10px;
+}
+.input{
+    width: 200px;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid black;
+    font-size: 16px;
+    outline: none;
+}

@@ -1,0 +1,13 @@
+.cards-container p {
+  font-size: 18px;
+  color: #666;
+  width: 100%;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+}
+

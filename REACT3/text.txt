@@ -1,0 +1,10 @@
+validations - formik,
+
+npm install formik
+
+useEffect()
+
+effect hook lets you perform side effects in function components
+
+data fetching, setting up a subscription, and manually changing the dom in react components are all examples of side effects
+

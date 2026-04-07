@@ -110,4 +110,4 @@ function EditDeleteSearch() {
   );
 }
 
-export default EditDeleteSearch;
+export default EditDeleteSearch

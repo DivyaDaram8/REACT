@@ -10,4 +10,4 @@ function Comp2({name, age}) {
   )
 }
 
-export default Comp2
+export default Comp2;

@@ -14,7 +14,7 @@ function Counter() {
   )
 }
 
-export default Counter
+export default Counter;
 
 // useRef does not trigger a re-render when its value changes,
 // so updating count.current will not cause the component to re-render.

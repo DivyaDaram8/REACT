@@ -124,4 +124,4 @@ function UserProfileForm() {
     );
 }
 
-export default UserProfileForm;
+export default UserProfileForm

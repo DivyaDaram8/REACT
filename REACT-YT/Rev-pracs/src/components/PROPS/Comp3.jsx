@@ -11,4 +11,4 @@ function Comp3({children}) {
   )
 }
 
-export default Comp3
+export default Comp3;

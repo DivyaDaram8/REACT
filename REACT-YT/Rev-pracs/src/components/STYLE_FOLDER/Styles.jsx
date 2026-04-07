@@ -14,4 +14,4 @@ function Styles() {
   )
 }
 
-export default Styles
+export default Styles;

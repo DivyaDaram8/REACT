@@ -17,7 +17,7 @@ function Fetch({url}) {
                 setData(res);
             }
             catch{
-                throw new Error('invalid url')
+                throw new Error('invalid url');
             }
         };
         fetchData();

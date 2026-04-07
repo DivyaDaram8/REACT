@@ -25,4 +25,4 @@ function UseState5() {
   )
 }
 
-export default UseState5
+export default UseState5;

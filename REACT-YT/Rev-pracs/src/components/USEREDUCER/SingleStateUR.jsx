@@ -20,7 +20,7 @@ const reducer = (state, action) => {
 function SingleStateUR() {
   // 3️⃣ state = current count, dispatch = function to update state
   const [state, dispatch] = useReducer(reducer, initialState);
-
+  // reducer returns the new state based on the action dispatched
   return (
     <div>
       <h1>Count: {state}</h1>

@@ -8,4 +8,4 @@ function P_InputComp({name, setName}) {
   )
 }
 
-export default P_InputComp
+export default P_InputComp;

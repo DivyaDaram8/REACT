@@ -6,6 +6,7 @@ function Ex1() {
     <div>
         <label htmlFor={id}>Email: </label>
         <input type="email" placeholder='Enter email' id={id}/>
+        
     </div>
   )
 }

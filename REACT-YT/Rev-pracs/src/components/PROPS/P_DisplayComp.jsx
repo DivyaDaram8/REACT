@@ -6,4 +6,4 @@ function P_DisplayComp({name}) {
   )
 }
 
-export default P_DisplayComp;
+export default P_DisplayComp

@@ -13,4 +13,4 @@ function Styles2() {
   )
 }
 
-export default Styles2
+export default Styles2;

@@ -32,7 +32,7 @@ function AutoInc() {
   )
 }
 
-export default AutoInc
+export default AutoInc;
 
 
 

@@ -17,7 +17,6 @@ function CondRend1() {
             <h1>Short circuit </h1>
             {isLoggedIn && <AdminPanel/>}
         </div>
-
     </div>
   )
 }
